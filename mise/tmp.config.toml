@@ -1,7 +1,11 @@
 [tools]
+bun = "latest"
+claude = "latest"
 codex = "latest"
 fastfetch = "latest"
 fzf = "latest"
+gh = "latest"
+jj = "latest"
 lazygit = "latest"
 neovim = "latest"
 node = "latest"
