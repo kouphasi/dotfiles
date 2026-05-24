@@ -9,3 +9,4 @@ keybind = shift+enter=text:\x1b\r
 font-family = HackGen Console NF Regular
 macos-icon=retro
 background-opacity=1
+theme = Catppuccin Frappe
