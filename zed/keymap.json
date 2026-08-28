@@ -187,5 +187,10 @@
     "bindings": {
       "space": "git::ToggleStaged"
     }
+  },
+  {
+    "bindings": {
+      "alt-shift-f": "text_finder::Toggle"
+    }
   }
 ]
