@@ -1,0 +1,34 @@
+#:schema https://docs.jj-vcs.dev/latest/config-schema.json
+
+[git]
+private-commits = '''description('private:*') | description('local:*')'''
+
+[remotes.origin]
+auto-track-created-bookmarks = "~local*"
+
+[ui]
+diff-editor = ":builtin"
+default-command = "status"
+
+[revsets]
+short-prefixes = "(trunk()..@)::"
+
+[aliases]
+l = ["log", "-n", "10"]
+ll = ["log"]
+ps = ["git", "push"]
+pl = ["git", "fetch"]
+
+[templates]
+new_description = '''
+if(parents.len() > 1,
+  "Merge " ++ parents.skip(1).map(|p| try(
+    p.bookmarks().first().name(),
+    p.change_id().shortest(8)
+  )).join(", ") ++ " into " ++ try(
+    parents.first().bookmarks().first().name(),
+    parents.first().change_id().shortest(8)
+  ) ++ "\n",
+  ""
+)
+'''
