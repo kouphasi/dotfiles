@@ -109,3 +109,8 @@ rex.bind("ctrl+tab", "last_tab")
 rex.bind("ctrl+shift+tab", "last_tab_reverse")
 
 
+
+-- cmd+0 で最後のタブへ移動する（Rex の既定では cmd+9 が最後のタブ、cmd+0 がフォントサイズのリセット）。
+-- cmd+9 は 9 番目のタブにする。フォントサイズのリセットはコマンドパレットから使う。
+rex.bind("cmd+[Digit0]", "client.tab.goto", { index = -1 })
+rex.bind("cmd+[Digit9]", "client.tab.goto", { index = 9 })
