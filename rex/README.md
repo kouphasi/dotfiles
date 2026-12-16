@@ -2,10 +2,10 @@
 
 [Rex](https://www.superlogical.com/rex) の設定です。キーバインドは Ghostty に合わせています。
 
-dotfiles の `rex/` を `~/.config/rex` にシンボリックリンクして使います。
+dotfiles の `rex/` を `~/.config/rex` にシンボリックリンクして使います。dotfiles を clone したディレクトリで次のコマンドを実行します。
 
 ```sh
-ln -s ~/practice/dotfiles/rex ~/.config/rex
+ln -s "$PWD/rex" ~/.config/rex
 ```
 
 プラグインは [rin2yh/rex-plugins](https://github.com/rin2yh/rex-plugins) と統合していて、同じリポジトリのローダー **rex_pack** で管理しています。外部のプラグインも自作のプラグインも、rex_pack を通して読み込みます。
